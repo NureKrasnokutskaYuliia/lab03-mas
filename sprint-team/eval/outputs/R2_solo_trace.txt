@@ -1,0 +1,3 @@
+  t, s  author             node                 route
+ 11.04  solo               solo@1               -
+llm_calls: {'solo': 1}, tokens: 1391, time: 11.04 s

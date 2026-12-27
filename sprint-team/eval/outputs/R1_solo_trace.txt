@@ -1,0 +1,3 @@
+  t, s  author             node                 route
+  7.65  solo               solo@1               -
+llm_calls: {'solo': 1}, tokens: 1613, time: 7.65 s

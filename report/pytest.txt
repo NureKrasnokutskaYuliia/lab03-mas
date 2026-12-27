@@ -1,0 +1,17 @@
+$ uv run pytest -v tests/unit
+tests/unit/test_coordinator.py::test_coordinator_delegates_to_one_expert PASSED
+tests/unit/test_experiment.py::test_experiment_compares_team_and_solo PASSED
+tests/unit/test_nodes.py::test_parse_request_numbers_backlog PASSED
+tests/unit/test_nodes.py::test_parse_request_lists_all_errors PASSED
+tests/unit/test_nodes.py::test_capacity_is_limited_by_sprint_and_rounded_down PASSED
+tests/unit/test_nodes.py::test_normalize_estimates PASSED
+tests/unit/test_nodes.py::test_plan_issues PASSED
+tests/unit/test_nodes.py::test_trim_plan_removes_dependents_and_keeps_limit PASSED
+tests/unit/test_nodes.py::test_render_report_hides_decision_for_blind_review PASSED
+tests/unit/test_workflow.py::test_approved_on_first_round PASSED
+tests/unit/test_workflow.py::test_revise_loop_passes_feedback_to_scrum_master PASSED
+tests/unit/test_workflow.py::test_loop_is_bounded PASSED
+tests/unit/test_workflow.py::test_overloaded_plan_returns_to_author_without_reviewer PASSED
+tests/unit/test_workflow.py::test_always_overloaded_plan_is_trimmed_by_program PASSED
+tests/unit/test_workflow.py::test_bad_request_is_rejected_without_llm PASSED
+============================== 15 passed in 2.24s ==============================

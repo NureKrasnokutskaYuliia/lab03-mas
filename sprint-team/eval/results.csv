@@ -1,0 +1,11 @@
+id,system,capacity,planned,load,plan_issues,estimated_items,risks,high_risks_uncovered,drafts,stop_reason,llm_calls,tokens,seconds
+R1,team,18,18,1.0,0,7,4,0,1,approved,5,4955,15.88
+R1,solo,18,18,1.0,0,7,3,0,1,single call,1,1613,7.65
+R2,team,4,2,0.5,0,6,4,0,3,max_drafts,8,9266,30.62
+R2,solo,4,13,3.25,1,6,3,0,1,single call,1,1391,11.04
+R3,team,21,14,0.67,0,7,4,0,1,approved,5,5359,34.43
+R3,solo,21,9,0.43,0,7,2,0,1,single call,1,1500,6.17
+R4,team,21,17,0.81,0,10,5,0,1,approved,5,6629,18.76
+R4,solo,20,18,0.9,0,10,4,0,1,single call,1,1854,6.93
+R5,team,10,8,0.8,0,8,4,0,3,max_drafts,7,8591,23.6
+R5,solo,10,21,2.1,1,8,3,0,1,single call,1,1553,5.5

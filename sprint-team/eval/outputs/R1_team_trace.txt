@@ -1,0 +1,13 @@
+  t, s  author             node                 route
+   0.0  sprint_team        intake@1             ok
+  5.26  capacity_planner   capacity_planner@1   -
+  5.41  estimator          estimator@1          -
+ 10.01  risk_analyst       risk_analyst@1       -
+ 10.01  sprint_team        analysis@1           -
+ 10.01  sprint_team        limits@1             -
+ 15.25  scrum_master       scrum_master@1       -
+ 15.25  sprint_team        plan_check@1         ok
+ 15.87  plan_reviewer      plan_reviewer@1      -
+ 15.87  sprint_team        gate@1               publish
+ 15.87  sprint_team        publish@1            -
+llm_calls: {'capacity_planner': 1, 'estimator': 1, 'risk_analyst': 1, 'scrum_master': 1, 'plan_reviewer': 1}, tokens: 4955, time: 15.88 s
